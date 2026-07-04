@@ -142,3 +142,6 @@ Response body:
 - CORS is locked to `ALLOWED_ORIGINS`; avoid `*`.
 - `paper_cache/` is used by backend to avoid re-downloading PDFs. Cache is limited to 500 MB (oldest files deleted when exceeded).
 - `EXPO_PUBLIC_API_URL=http://localhost:8000` is local-only; use an ngrok/public backend URL when testing outside your local machine.
+
+##Pictures
+<img width="838" height="929" alt="verih" src="https://github.com/user-attachments/assets/f0abb2f4-ef1d-452b-94d7-28130cf33102" />
